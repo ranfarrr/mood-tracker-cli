@@ -1,0 +1,15 @@
+{
+  "name": "mood-tracker",
+  "version": "1.0.0",
+  "description": "A simple CLI mood tracker that logs daily moods to a local JSON file",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "log": "node src/index.js log",
+    "history": "node src/index.js history",
+    "stats": "node src/index.js stats"
+  },
+  "keywords": ["mood", "tracker", "cli", "journal"],
+  "author": "Randy",
+  "license": "MIT"
+}
